@@ -1,5 +1,7 @@
 # Cat Quest
 
+https://bleachpop.github.io/Cat-Quest/
+
 A retro Atari 2600 style castle adventure for the browser, inspired by the classic Adventure. You are a blocky white square sneaking through castles, mazes, forests and dark crypts, carrying a key and a bag of burgers while guard cats and a flying dog try to stop you.
 
 The whole game is one self-contained file: `index.html`. No build step, no dependencies. Open it in any modern browser, on desktop (keyboard) or phone (touch controls).
